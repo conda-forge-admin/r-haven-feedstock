@@ -1,4 +1,4 @@
-{% set version = "2.5.5" %}
+{% set version = "2.6.1" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,12 +9,12 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/haven_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/haven/haven_{{ version }}.tar.gz
-  sha256: 9482cd9c3760e1838acf687235317fed97fa6bf79219d3216f0ea447d4b1c9a5
+  sha256: 0e6ac40ad18e082d6a5e89cfcca3ac5827bee11fe0e966f28af529a2f6e5f07f
   #patches:
   #  - r-haven-libiconv.patch
 
 build:
-  number: 2
+  number: 0
   rpaths:
     - lib/R/lib/
     - lib/
@@ -31,8 +31,8 @@ requirements:
     - r-forcats                    # [build_platform != target_platform]
     - r-hms                        # [build_platform != target_platform]
     - r-lifecycle                  # [build_platform != target_platform]
-    - r-readr                      # [build_platform != target_platform]
-    - r-rlang                      # [build_platform != target_platform]
+    - r-rlang >=1.2.0              # [build_platform != target_platform]
+    - r-s7 >=1.0.0                 # [build_platform != target_platform]
     - r-tibble                     # [build_platform != target_platform]
     - r-tidyselect                 # [build_platform != target_platform]
     - r-vctrs                      # [build_platform != target_platform]
@@ -54,8 +54,8 @@ requirements:
     - r-forcats >=0.2.0
     - r-hms
     - r-lifecycle
-    - r-readr >=0.1.0
-    - r-rlang >=0.4.0
+    - r-rlang >=1.2.0
+    - r-s7 >=1.0.0
     - r-tibble
     - r-tidyselect
     - r-vctrs >=0.3.0
@@ -67,8 +67,8 @@ requirements:
     - r-forcats >=0.2.0
     - r-hms
     - r-lifecycle
-    - r-readr >=0.1.0
-    - r-rlang >=0.4.0
+    - r-rlang >=1.2.0
+    - r-s7 >=1.0.0
     - r-tibble
     - r-tidyselect
     - r-vctrs >=0.3.0
